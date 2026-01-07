@@ -30,7 +30,7 @@ REM guessed. However, it uses setlocal at the start and does not
 REM export BOOST_JAM_TOOLSET, and I don't know how to do that
 REM properly. Default to msvc if not specified.
 
-SET TOOLSET=msvc
+SET TOOLSET=gcc : 15.1.0 : powerpc-eabi-g++.exe
 
 IF "%1"=="gcc" SET TOOLSET=gcc
 IF "%1"=="clang" SET TOOLSET=clang
